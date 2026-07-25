@@ -4,8 +4,8 @@ Replication code for:
 
 **Retrieval and Accounting-Identity Constraints Improve Earnings Expectations for Distressed Firms**
 
-SungHyeon Kim (Seoul National University of Science and Technology)
 SeungBin Hong (Jeju National University)
+SungHyeon Kim (Seoul National University of Science and Technology)
 
 *Finance Research Letters*, 2026
 
@@ -88,9 +88,9 @@ FRL/
 ## Citation
 
 ```bibtex
-@article{kim2026retrieval,
+@article{hong2026retrieval,
   title={Retrieval and Accounting-Identity Constraints Improve Earnings Expectations for Distressed Firms},
-  author={Kim, SungHyeon and Hong, SeungBin},
+  author={Hong, SeungBin and Kim, SungHyeon},
   journal={Finance Research Letters},
   year={2026},
   note={Forthcoming}
@@ -103,8 +103,8 @@ MIT License
 
 ## Contact
 
-- SungHyeon Kim: ironwar0000@naver.com
 - SeungBin Hong: hongrizon@stu.jejunu.ac.kr
+- SungHyeon Kim: ironwar0000@naver.com
 
 ## Data Availability
 
